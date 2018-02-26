@@ -63,4 +63,10 @@ While this is not relevant to the question, please be aware that in Java there a
 
 This question is a refresher on modulo arithmetic which you have seen in DMTH137 (and probably many other COMP courses). 
 
-To check the answer
+Here is the answer so that you can check it:
+1. 2 and 301319653479
+2. 3 and 323212734804
+3. 15 and 76571132870
+4. 1 and 1
+5. 1 and 1
+6. 2 and 523857108363
