@@ -1,3 +1,5 @@
+https://github.com/sutantyo/comp343_2018_S1/wiki/Workshop-1
+
 ### Question 1
 
 (to be submittted)
