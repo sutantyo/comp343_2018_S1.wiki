@@ -7,21 +7,17 @@
 The lecture notes noted the following security properties:
 1. Confidentiality
 2. Integrity
-3. Authentication of origin
-4. Entity Authentication
-5. Non-repudiation
-6. Anonymity
-7. Fairness
-8. Availability 
-
-Authentication of origin, as the name suggests ensure the authenticity of the origin of a message, whereas entity authentication involves real-time verification (e.g. active session). 
+3. Authentication (entity and data origin)
+4. Non-repudiation
+5. Anonymity
+6. Fairness
+7. Availability 
 
 The four different areas are: a bank, an air force base, a hospital, and the home. 
 
 **The bank**
 - confidentiality and integrity via encryption (network traffic, internet banking, ATM network)  
-- authentication of origin (digital signature, interbank communication, transfer/withdrawal requests, credit card)
-- entity authentication (internet banking)
+- authentication (internet banking, interbank communication, transfer/withdrawal requests, credit card)
 - non-repudiation (using digital signatures/authentication to confirm transactions)
 
 **The air force base**
@@ -40,13 +36,31 @@ The four different areas are: a bank, an air force base, a hospital, and the hom
 - anonymity (hides identity of participants in a study)
 
 **The home**
-- confidentiality (
+- confidentiality (???)
 - integrity (WiFi encryption to ensure packets are not tampered with)
-- authentication of origin 
-- entity authentication (login to various devices)
+- authentication (login to various devices, vpn to your home computer)
 
 **Are there vulnerabilities which cryptographic controls cannot mitigate?**
 
-We can say right away that we cannot use cryptography to defend against availability attacks (e.g. DDoS). It also cannot protect against natural disaster and other physical threats (e.g. vandalism, military attack, ram raids). 
+We can say right away that generally we cannot use cryptography to defend against availability attacks (e.g. DDoS). It also cannot protect against natural disaster and other physical threats (e.g. vandalism, military attack, ram raids). 
 
-Cryptography also cannot defend against insiders who can abuse their privilege, e.g. rogue agents.
+It is also hard to use cryptography to defend against insiders who can abuse their privilege, e.g. rogue agents. 
+
+
+### Question 3
+
+Conversion between binary, decimal, and hexadecimal (0-f). The numbers are small enough so that you can do this by hand, but I suggest that you also see how to do this using Java or Python.
+
+### Question 4
+
+Obviously you will not be able to do this question by hand, and again I suggest using either Java or Python. For Java, you will need to use the BigInteger class, and that is what I plan to do in the class.
+
+Please refer to the Javadoc here: https://docs.oracle.com/javase/9/docs/api/java/math/BigInteger.html
+
+While this is not relevant to the question, please be aware that in Java there are two bit shift operators, >> and >>>, with one major difference. I will discuss in class (or alternatively you can google it).
+
+### Question 5
+
+This question is a refresher on modulo arithmetic which you have seen in DMTH137 (and probably many other COMP courses). 
+
+To check the answer
