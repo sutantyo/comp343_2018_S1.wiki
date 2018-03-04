@@ -70,8 +70,13 @@ For the question itself, it is another ECB mode question. It would probably be e
 93354add 58278b64 fd9d1d164 ca2c563 7981f7b0 8d503845 34d96355 e74789f6
 
     TRAN     SFER     1017     9328     1003     6244     0000     0237
-93354add 58278b64 7981f7b08 d503845 a57d69a4 1d36d8b4 753e0786 c753d884
+93354add 58278b64 7981f7b0 8d503845 a57d69a4 1d36d8b4 753e0786 c753d884
 
+
+Checking balance:
+
+    BALA     NCE_     1017     9328     0000     0000     4317     8201
+de822fd0 c71ade5e 7981f7b0 8d503845 692d3a01 441acbc9 e657e366 c2a7f078
 
 Paying Telstra bill:
 
