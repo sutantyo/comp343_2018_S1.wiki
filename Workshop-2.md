@@ -22,17 +22,28 @@ You can do this easily by process of elimination. The codes are 5231, 1523, 2543
 
 ### Question 3
 
-It might be interesting to know that the final exam often has a question asking you to solve a caesar cipher. My solution to this is to brute force them. 
+It might be interesting to know that the final exam often has a question asking you to solve a caesar cipher. My solution to this is to brute force them. Parts of the question hint on frequency analysis.
 
 ### Question 4
 
-Hint: function composition
+Let's say we assign numbers to characters: 
 ```
-E -> 3 * 4  + 5 = 17 () -> 5 * 17 + 7 =  
-A -> 3 * 0  + 5 = 8  () -> 5 * 8  + 7 = 
-S -> 3 * 18 + 5 = 10 () -> 5 * 10 + 7 = 
-Y -> 3 * 24 + 5 = 2  () -> 5 * 2  + 7 =
+a = 0   h = 7    o = 14   v = 21 
+b = 1   i = 8    p = 15   w = 22
+c = 2   j = 9    q = 16   x = 23
+d = 3   k = 10   r = 17   y = 24
+e = 4   l = 11   s = 18   z = 25
+f = 5   m = 12   t = 19
+g = 6   n = 13   u = 20
 ```
+Then one method to encrypt a character is to map it to another character using the function f(x) = ax + b. In our example, we have two functions: 3x + 5 and 5x + 7.
+```
+e -> 3 * 4  + 5 = 17 (r) -> 5 * 17 + 7 = 14 (o)  
+a -> 3 * 0  + 5 = 5  (e) -> 5 * 5  + 7 = 6  (g)
+s -> 3 * 18 + 5 = 7  (h) -> 5 * 7  + 7 = 16 (q)
+y -> 3 * 24 + 5 = 25 (z) -> 5 * 25 + 7 = 2  (c)
+```
+
 ### Question 6
 
 I am not sure how much you need to know about groups, but it is not a difficult concept, and you can read about it here: https://www.mathsisfun.com/sets/groups-introduction.html (you can read the formal definition about it after you get a feel about what it is).
