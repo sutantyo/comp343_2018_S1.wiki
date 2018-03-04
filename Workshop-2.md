@@ -2,7 +2,7 @@ In this week workshop, every question has a quiz component, so I cannot discuss 
 
 Some refreshers:
 
-###DES
+### DES
 
 DES is a symmetric-key block cipher. It is a product cipher, i.e. a combination of two or more transformations to obtain a stronger cipher than it is possible from using the individual transformation. In this case, the two transformations are the P-box (permutation) and the S-box (substitution). 
 
@@ -12,13 +12,43 @@ It is also a Feistel cipher, shown below (from https://en.wikipedia.org/wiki/Fei
 
 A more complete information can be found in: http://cacr.uwaterloo.ca/hac/about/chap7.pdf (including the answer to one of the quiz questions). I understand it can be intimidating, but actually it is quite simple. However, please check with the lecturer about how much you need to know for the exam (I certainly don't want to memorise all the steps).   
 
-### Question 1
+### Question 2
 
 You can do this easily by process of elimination. The codes are 5231, 1523, 2543, and represents three of GRIN, IRON, LONG, RING:
 
 1. Obviously only one of LONG and RING can be represented by the numbers, because none of the last 2 digits of the numbers are the same
 2. Notice the 23 sequence in both codes, this corresponds to IN, so you know 1523 is GRIN and 5231 is RING. Or more generally, notice that one word is just a permutation of the other.
 3. We know 1 = G, 2 = I, 3 = N, 5 = R, so it is easy to see that 2543 = IR?N, so it must be IRON.
+
+### Question 3
+
+It might be interesting to know that the final exam often has a question asking you to solve a caesar cipher. My solution to this is to brute force them. 
+
+### Question 4
+
+Hint: function composition
+```
+E -> 3 * 4  + 5 = 17 () -> 5 * 17 + 7 =  
+A -> 3 * 0  + 5 = 8  () -> 5 * 8  + 7 = 
+S -> 3 * 18 + 5 = 10 () -> 5 * 10 + 7 = 
+Y -> 3 * 24 + 5 = 2  () -> 5 * 2  + 7 =
+```
+### Question 6
+
+I am not sure how much you need to know about groups, but it is not a difficult concept, and you can read about it here: https://www.mathsisfun.com/sets/groups-introduction.html (you can read the formal definition about it after you get a feel about what it is).
+
+If you are required to understand what a group is, I will probably go through it again in the tutorial
+
+### Question 7
+
+The idea of the question is to show you why ECB is bad. Please remember that there are four modes of operations in block ciphers:
+1. ECB (Electronic Code Book)
+2. CBC (Cipher Block Chaining)
+3. CFB (Cipher Feedback) -> this is very similar to CBC
+4. OFB (Output Feedback) -> also very similar to CBC
+5. CTR (Counter)
+
+Check out the pictures in https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation
 
 ### Question 8
 
@@ -28,4 +58,24 @@ The question is trying to illustrate the known-plaintext attack. Please remember
 3. Chosen plaintext (attacker can choose and encrypt any plaintext)
 4. Chosen ciphertext (attacker can choose and decrypt any ciphertext)
 
-Oracle, as the name suggest, is a party that can answer any question. An oracle attack is an attack that exploits a vulnerability in the system to guide an attacker along by answering questions. 
+Oracle, as the name suggest, is a party that can answer any question. An oracle attack is an attack that exploits a vulnerability in the system to guide an attacker along by answering questions.
+
+For the question itself, it is another ECB mode question. It would probably be easier if you write it in blocks of 8:
+
+```
+    TRAN     SFER     1017     9328     1036     6247     1000     0000
+93354add 58278b64 7981f7b0 8d503845 fd9d1d16 4ca2c563 d3e1e17b 816abf9b
+
+    TRAN     SFER     1036     6247     1017     9328     0750     0000
+93354add 58278b64 fd9d1d164 ca2c563 7981f7b0 8d503845 34d96355 e74789f6
+
+    TRAN     SFER     1017     9328     1003     6244     0000     0237
+93354add 58278b64 7981f7b08 d503845 a57d69a4 1d36d8b4 753e0786 c753d884
+
+
+Paying Telstra bill:
+
+    TRAN     SFER     1722     3968     1003     6244     0000     0143
+93354add 58278b64 5e1fe0d8 31ba8287 a57d69a4 1d36d8b4 c519e07b f4a15c01
+```
+
