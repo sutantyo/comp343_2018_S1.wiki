@@ -1,4 +1,4 @@
-https://github.com/sutantyo/comp343_2018_S1/wiki/Workshop-1
+https://github.com/sutantyo/comp343_2018_S1/wiki/
 
 ### Question 1
 
