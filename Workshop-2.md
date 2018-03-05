@@ -61,6 +61,8 @@ The idea of the question is to show you why ECB is bad. Please remember that the
 
 Check out the pictures in https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation
 
+You need to use https://www.tools4noobs.com/online_tools/encrypt/ for AES-128 encryption, and here you want Rijndael (the original name). 
+
 ### Question 8
 
 The question is trying to illustrate the known-plaintext attack. Please remember that there are four types of attacks on a cryptosystem (i.e. cryptanalysis):
