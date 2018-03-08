@@ -39,7 +39,7 @@ g = 6   n = 13   u = 20
 Then one method to encrypt a character is to map it to another character using the function f(x) = ax + b. In our example, we have two functions: 3x + 5 and 5x + 7.
 ```
 e -> 3 * 4  + 5 = 17 (r) -> 5 * 17 + 7 = 14 (o)  
-a -> 3 * 0  + 5 = 5  (e) -> 5 * 5  + 7 = 6  (g)
+a -> 3 * 0  + 5 = 5  (f) -> 5 * 5  + 7 = 6  (g)
 s -> 3 * 18 + 5 = 7  (h) -> 5 * 7  + 7 = 16 (q)
 y -> 3 * 24 + 5 = 25 (z) -> 5 * 25 + 7 = 2  (c)
 ```
