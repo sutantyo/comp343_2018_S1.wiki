@@ -29,7 +29,7 @@ What about if you have 10 people? How many ways can you pair up 10 people? 10 ch
 
 The chance of all 23 people having different birthdays is (364/365)^253 ~= 49.95%. So once you have 23 people, there is around 50.05% chance that there are two people with the same birthday.
 
-You can find a lot of explanations about the Birthday Paradox if you look online, e.g:
+If you don't find the above explanation useful, you can find a lot of explanations about the Birthday Paradox if you look online, e.g:
 
 - https://betterexplained.com/articles/understanding-the-birthday-paradox/
 - (more basic): https://betterexplained.com/articles/understanding-the-birthday-paradox/
