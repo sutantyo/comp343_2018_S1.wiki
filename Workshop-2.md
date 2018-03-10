@@ -48,7 +48,23 @@ y -> 3 * 24 + 5 = 25 (z) -> 5 * 25 + 7 = 2  (c)
 
 I am not sure how much you need to know about groups, but it is not a difficult concept, and you can read about it here: https://www.mathsisfun.com/sets/groups-introduction.html (you can read the formal definition about it after you get a feel about what it is).
 
-If you are required to understand what a group is, I will probably go through it again in the tutorial
+Remember that a group has two things: a set and a binary operator, and it must have four things:
+
+1. Associativity
+2. Identity
+3. Inverse
+4. Closure (closed set under the binary operator)
+
+The canonical example is the set of integers with the addition operator: identity is 0, inverse of a is -a, and it is obviously closed. 
+
+The canonical non-example is the set of integers with the multiplication operator: you do not have inverses (e.g. the identity is 1, so what is the inverse of 3? 1/3 is not in the set!)
+
+You can extend this idea further, and in the tutorial we noted that the set of Caesar ciphers form a group under the function composition operator, that is, if you combine two Caesar ciphers together. For example, if you combine the Caesar cipher with k = a, and Caesar cipher with k = b, you end up with a Caesar cipher with k = a+b. 
+
+1. It is certainly associative (doesn't matter if you shift by a first of by b first).
+2. It has identity, namely the Caesar cipher where you do not shift at all (k = 0). You can combine any Caesar cipher with the identity Caesar cipher, and you will get the same cipher.
+3. It has inverses, i.e the Caesar cipher with key k = a has the inverse Cipher with key k = 26 - a mod 26.
+4. It is closed: there are only 26 Caesar ciphers, and combining any two Caesar ciphers always result into another Caesar cipher in the set.
 
 ### Question 7
 
