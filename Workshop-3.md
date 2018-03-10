@@ -1,4 +1,4 @@
-## Birthday Paradox
+### Birthday Paradox
 
 The main idea of this 'paradox' is that, if you are one of N people in the room, then the chance of finding someone else who has the same birthday as you is pretty low. However, chance of finding **ANY TWO** people with the same birthday is not as low. 
 
@@ -54,5 +54,4 @@ If you need more information, you can find a lot of explanations about the Birth
 
 - https://www.scientificamerican.com/article/bring-science-home-probability-birthday-paradox/
 - (more thorough): https://betterexplained.com/articles/understanding-the-birthday-paradox/
-
 
