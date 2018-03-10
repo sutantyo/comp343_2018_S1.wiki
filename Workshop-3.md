@@ -6,7 +6,7 @@ Suppose you are in a room with n people. Let's pick a random person. What's the 
 
 Now, what are the chance of picking two people, and then they both having different birthday to yours? It would be (364/365)^2 ~= 99.45%. Three people? (364/365)^3 ~= 99.18%. How about four people? 98.91%. 253 people? Around 49.95% chance.
 
-If you pick 253 people, then there is around 49.95% chance that all 253 of them have different birthdays to you, which means there is around 50.05% chance that at least one of them has the same birthday as you! So you need 253 people to accomplish this. What the heck? Isn't the number supposed to be 23?
+If you pick 253 people, then there is around 49.95% chance that all 253 of them have different birthdays to you, which means there is around 50.05% chance that at least one of them has the same birthday as you! So you need 253 people to accomplish this. Wait, isn't the number supposed to be 23?
 
 This is where you need to understand the difference between the questions:
 
@@ -23,7 +23,16 @@ Here is when it gets different. Right now we have three people, say A, B, and C.
 
 The chance of two people having different birthdays is 364/365. So the chance of 3 pairs of people having different birthdays are (364/365)^3 ~= 99.18%. 
 
-What about if you have 4 people? How many ways can you pair up 4 people? 6 ways (4 choose 2), so the chance that everyone have different birthdays is (364/365)^6 ~= 98.37%. 
+What about if you have 4 people? How many ways can you pair up 4 people? 
+
+- A and B have different birthdays
+- A and C have different birthdays
+- A and D have different birthdays
+- B and C have different birthdays
+- B and D have different birthdays
+- C and D have different birthdays
+
+So the chance that everyone have different birthdays is (364/365)^6 ~= 98.37%. 
 
 What about if you have 10 people? How many ways can you pair up 10 people? 10 choose 2 is 45, so (364/365)^45 = 88.39%. How about 23 people? 23 choose 2 is 253 (hey, remember that number from above?). 
 
