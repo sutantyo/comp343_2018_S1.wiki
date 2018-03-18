@@ -83,11 +83,11 @@ For the answer, you need to pad the binary string with 1 character at the start.
 
 ## Question 3
 
-Question 3 is about the correct implementation of Pollard's rho method for integer factorisation. If you need more information than what is given at the lecture notes, then you can check out the wikipedia page: https://en.wikipedia.org/wiki/Pollard%27s_rho_algorithm, but I much prefer the explanation here: https://www.cs.colorado.edu/~srirams/courses/csci2824-spr14/pollardsRho.html (you can skip a lot of the mathematics). I'm going to repeat parts of the 2nd link below.
+Question 3 is about the correct implementation of Pollard's rho method for integer factorisation. If you need more information than what is given at the lecture notes, then you can check out the wikipedia page: https://en.wikipedia.org/wiki/Pollard%27s_rho_algorithm, but I much prefer the explanation here: https://www.cs.colorado.edu/~srirams/courses/csci2824-spr14/pollardsRho.html (you can skip a lot of the mathematics). 
 
 As noted on those pages, this algorithm is based on Floyd's cycle finding algorithm (the hare and the tortoise): https://en.wikipedia.org/wiki/Cycle_detection#Floyd's_Tortoise_and_Hare
 
-Remember the birthday paradox? You don't need to work out why, but on average, you should be able to find a collision after O(sqrt(N)) pairs (the link above has a detailed explanation on why this is, you can ignore the code). 
+Remember the birthday paradox? You don't need to work out why, but on average, you should be able to find a collision after O(sqrt(N)) pairs (the link above has a detailed explanation on why this is).
 
 I think the best way to understand how this algorithm works is to use an actual example. Suppose we want to factorise N = 7171 = 71 * 101. Consider these two sequences:
 ```
@@ -96,15 +96,17 @@ f(x) = x^2 + 1 mod 7171
 g(x) = f(f(x)) = (x^2+1)^2+1 mod N 
  26 -> 6557 -> 6347 -> 2218 -> 4936 -> 4560 ->  375 -> 4389 -> 5471
 ```
-Since GCD(5471-219,7171) = 101, we just found that 101 is a divisor of 7171!
-Now reduce them modulo 101:
+Since GCD(5471-219,7171) = 101, we just found that 101 is a divisor of 7171! If this is the case, then this means there is a repetition modulo 101 (i.e. 219 mod 101 == 5471 mod 101). 
+Notice that if you reduce them modulo 101:
 ```
 f(x) = x^2 + 1 mod 101
   5 -> 26 -> 71 -> 93 -> 65 -> 85 -> 55 -> 97 -> 17 
 g(x) = f(f(x)) = (x^2+1)^2+1 mod 101 
  26 -> 93 -> 85 -> 97 -> 88 -> 15 -> 72 -> 46 -> 17
 ```
+So in fact the complexity of Pollard's rho algorithm is not O(sqrt(N)) because it depends on a much shorter cycle, namely the sequence of integers modulo p, where p is the smaller of the prime divisors.
 
+By the way, here are the PARI code that you need to compare:
 ```
 {rho(N)=
 local(x,y,nb,g);
