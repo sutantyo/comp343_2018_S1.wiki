@@ -2,6 +2,10 @@
 
 You can find PARI reference card here: http://math.mit.edu/~brubaker/PARI/PARIrefcard.pdf
 
+## Quirks
+
+- List (or arrays) starts at 1, not 0
+
 ## Installation and Usage
 
 If you are happy with Java or Python, then you can keep on using them. At the moment I can only think of one PARI function that (possibly) doesn't exist in Java/Python.
