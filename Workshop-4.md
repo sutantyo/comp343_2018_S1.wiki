@@ -137,3 +137,27 @@ while(1,
      );
 if(g == N,print("Fail"), return(g))}
 ```
+
+## Question 4
+
+Here is a refresher of El Gamal from the lecture notes:
+
+1. Setup: choose g modulo p, such that g is a generator of p (will discuss what this is later, you can use `znprimroot` in PARI)
+2. Key Generation: 
+    1. Alice chooses secret exponent n1, compute h1 = g^n1, and make h1 public
+    2. Bob chooses secret exponent n2, compute h2 = g^n2, and make h2 public
+3. Encryption: Alice sending to Bob: C = M x h2^n1 
+4. Decryption: Bob computes D = h1^n2 = g^(n1*n2) = h2^n1, so all you need now is to invert D, and you should be able to recover M
+
+Note that this is essentially the method used in Diffie-Hellman key exchange. 
+
+For part (d), for Bob to send a message to Alice in a randomised way, he can do the following:
+
+1. Compute r = g^k and C = M x h1^k
+2. Send (r,C) to Alice, but **not** k
+
+Can you work out how Alice can decrypt the message?
+
+<!--- 
+The cipher is C = M * h1^k = M * g^(n1*k) = M * r^n1, so Alice need to divide by r^n1.
+--> 
