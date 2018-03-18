@@ -12,7 +12,6 @@ that you can read from the lecture notes:
 In case the RSAmoduli.txt is not on iLearn, I have put it on my repository. Unfortunately, it is written in PARI syntax (nested list), so it might be a bit of a pain if you want to use Java. Note that the text is in the format `[ [N1,e1], [N2,e2], ..., [N50,e50] ]`, so the moduli is the first element of the pair.
 
 Note also that in PARI, arrays start at index 1. 
-
 <!---
 ```
 {question2() =
@@ -140,7 +139,7 @@ if(g == N,print("Fail"), return(g))}
 
 ## Question 4
 
-Here is a refresher of El Gamal from the lecture notes:
+ElGamal is an encryption algorithm based on DLP (Discrete Log Problem). Here is a refresher of El Gamal from the lecture notes:
 
 1. Setup: choose g modulo p, such that g is a generator of p (will discuss what this is later, you can use `znprimroot` in PARI)
 2. Key Generation: 
@@ -161,3 +160,26 @@ Can you work out how Alice can decrypt the message?
 <!--- 
 The cipher is C = M * h1^k = M * g^(n1*k) = M * r^n1, so Alice need to divide by r^n1.
 --> 
+
+## Question 5
+
+From the notes, Silver-Pohlig-Hellman reduction shows that the difficulty of DLP depends on the size of the largest prime factor of p-1, not p. 
+
+Here is a refresher:
+
+```
+we want to break h = g^n mod p, where p = s*t
+
+let
+g_s = g^{(p-1)/s} (of order s)
+h_s = h^{(p-1)/s} = g^{n(p-1)/s} = g_s^n
+
+g_t = g^{(p-1)/t} (of order t)
+h_t = h^{(p-1)/t} = g^{n(p-1)/t} = g_t^n
+```
+You can solve for `h_s = g_s^n` and `h_t = g_t^n` and then use Chinese remainder theorem to find the answer modulo p.
+
+
+
+
+
