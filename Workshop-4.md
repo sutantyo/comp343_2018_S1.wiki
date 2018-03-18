@@ -87,7 +87,7 @@ Question 3 is about the correct implementation of Pollard's rho method for integ
 
 As noted on those pages, this algorithm is based on Floyd's cycle finding algorithm (the hare and the tortoise): https://en.wikipedia.org/wiki/Cycle_detection#Floyd's_Tortoise_and_Hare
 
-Remember the birthday paradox? Let's change the question a bit. If you have to guess a number between 1 to 1000
+Remember the birthday paradox? You don't need to work out why, but on average, you should be able to find a collision after O(sqrt(N)) pairs (the link above has a detailed explanation on why this is, you can ignore the code). 
 
 I think the best way to understand how this algorithm works is to use an actual example. Suppose we want to factorise N = 7171 = 71 * 101. Consider these two sequences:
 ```
@@ -103,6 +103,8 @@ f(x) = x^2 + 1 mod 101
   5 -> 26 -> 71 -> 93 -> 65 -> 85 -> 55 -> 97 -> 17 
 g(x) = f(f(x)) = (x^2+1)^2+1 mod 101 
  26 -> 93 -> 85 -> 97 -> 88 -> 15 -> 72 -> 46 -> 17
+```
+
 ```
 {rho(N)=
 local(x,y,nb,g);
