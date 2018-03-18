@@ -81,3 +81,55 @@ M = lift(Mod(C,N)^d) = 450696310875366076571326558882406565616208713964217967563
 
 For the answer, you need to pad the binary string with 1 character at the start. It should give you a nice message.
 
+## Question 3
+
+Question 3 is about the correct implementation of Pollard's rho method for integer factorisation. If you need more information than what is given at the lecture notes, then you can check out the wikipedia page: https://en.wikipedia.org/wiki/Pollard%27s_rho_algorithm, but I much prefer the explanation here: https://www.cs.colorado.edu/~srirams/courses/csci2824-spr14/pollardsRho.html (you can skip a lot of the mathematics). I'm going to repeat parts of the 2nd link below.
+
+As noted on those pages, this algorithm is based on Floyd's cycle finding algorithm (the hare and the tortoise): https://en.wikipedia.org/wiki/Cycle_detection#Floyd's_Tortoise_and_Hare
+
+Remember the birthday paradox? Let's change the question a bit. If you have to guess a number between 1 to 1000
+
+I think the best way to understand how this algorithm works is to use an actual example. Suppose we want to factorise N = 7171 = 71 * 101. Consider these two sequences:
+```
+f(x) = x^2 + 1 mod 7171
+  5 ->   26 ->  677 -> 6557 -> 4105 -> 6347 -> 4903 -> 2218 ->  219 
+g(x) = f(f(x)) = (x^2+1)^2+1 mod N 
+ 26 -> 6557 -> 6347 -> 2218 -> 4936 -> 4560 ->  375 -> 4389 -> 5471
+```
+Since GCD(5471-219,7171) = 101, we just found that 101 is a divisor of 7171!
+Now reduce them modulo 101:
+```
+f(x) = x^2 + 1 mod 101
+  5 -> 26 -> 71 -> 93 -> 65 -> 85 -> 55 -> 97 -> 17 
+g(x) = f(f(x)) = (x^2+1)^2+1 mod 101 
+ 26 -> 93 -> 85 -> 97 -> 88 -> 15 -> 72 -> 46 -> 17
+```
+{rho(N)=
+local(x,y,nb,g);
+x = y = 2;
+nb = 0;
+while(1,
+        nb++;
+        x = (x^2+1)%N;
+        y = (y^2+1)%N;
+        y = (y^2+1)%N;
+        g = gcd(x - y, N);
+        if(g > 1, print("Number of iterations: ", nb);break);
+     );
+if(g == N,print("Fail"), return(g))}
+```
+
+```
+{rho2(N)=
+local(x,y,nb,g);
+x = y = 2;
+nb = 0;
+while(1,
+        nb++;
+        x = random(N);
+        y = random(N);
+        g = gcd(x - y, N);
+        if(g > 1, print("Number of iterations: ", nb);break);
+     );
+if(g == N,print("Fail"), return(g))}
+```
