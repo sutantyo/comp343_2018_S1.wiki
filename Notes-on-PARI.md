@@ -1,3 +1,7 @@
+## Reference
+
+You can find PARI reference card here: http://math.mit.edu/~brubaker/PARI/PARIrefcard.pdf
+
 ## Installation and Usage
 
 If you are happy with Java or Python, then you can keep on using them. At the moment I can only think of one PARI function that (possibly) doesn't exist in Java/Python.
@@ -56,4 +60,3 @@ while(count <= N,
 return(answer);
 }    
 ```
-You can find PARI reference card here: http://math.mit.edu/~brubaker/PARI/PARIrefcard.pdf
