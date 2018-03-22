@@ -141,7 +141,7 @@ if(g == N,print("Fail"), return(g))}
 
 ElGamal is an encryption algorithm based on DLP (Discrete Log Problem). Here is a refresher of El Gamal from the lecture notes:
 
-1. Setup: choose g modulo p, such that g is a generator of p (will discuss what this is later, you can use `znprimroot` in PARI)
+1. Setup: choose g modulo p, such that g is a generator of Z_p (will discuss what this is later, you can use `znprimroot` in PARI)
 2. Key Generation: 
     1. Alice chooses secret exponent n1, compute h1 = g^n1, and make h1 public
     2. Bob chooses secret exponent n2, compute h2 = g^n2, and make h2 public
