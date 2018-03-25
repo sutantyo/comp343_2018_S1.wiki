@@ -1,6 +1,45 @@
+## From last week:
+
+Randomised encryption and Silver-Pohlig Helman
+
 ## Question 1
 
+DSA Parameters:
+```
+   p prime of size 2048 bits 
+   q prime of size 224 bits, q | (p-1)
+   g an integer mod p with order q, i.e. g^q = 1 mod p
+```
+I think the lecture notes is a bit cryptic here: it says you should choose gamma such that gamma^((p-1)/q) != 1 mod p and then set g = gamma^((p-1)/q, but I said above that g should be of order q. Sounds schizophrenic. 
 
+In fact, what happens is, you try random values of gamma, until you don't get a 1 (because g = 1 would be useless). If you pick a random gamma, and then gamma^((p-1)/q) is some integer, then you know this has order q. 
+
+Each user then computes the private and public keys (just like ElGamal):
+```
+   a - secret key, 0 < a < q
+   h_a = g^a - public key
+```
+Signing:
+```
+  Generate random k, 0 < k < q
+  Compute r = [g^k mod p] mod q
+  Compute s = [k^-1 (H(m) + ar)] mod q    where H(m) is a hash function
+  Sends (r,s) as signature of M
+```
+Verification:
+```
+  Compute w = s^-1 mod q
+          u1 = (H(m)w) mod q
+          u2 = rw mod q
+          v = [(g^u1 h_a^u2) mod p] mod q
+  Accept if v = r
+```
+To see how this works is actually pretty simple. Just expand `v` and see that it matches `r`. Namely
+```
+v = g^( (H(m)+ar)/s ) mod q
+  = g^( (H(m)+ar)/H(m)+ar * k ) mod q
+  = g^k mod q
+```
 
 ## Question 2
 
@@ -41,9 +80,28 @@ because he knows n_B
 
 An undeniable signature is a signature that requires the cooperation of the signer in order for it to be verified.
 
-Here is one scheme:
+Here is one scheme using ElGamal:
 
+```
+Parameters:
+    q - prime
+    p - prime, p = 2q + 1
+    g - generator of subgroup of order q mod p
+    a - Alice's secret key
+    h - g^a mod p, Alice's public key
+    M - message, M = g^k for some k (what k is is not important, but this means M is in the subgroup)
 
+    Signing: 
+        s = M^a mod p
+
+    Verifying:
+        Bob selects random integers x1, x2 in [1,q-1]
+        Bob computes z = s^x1 h^x2 and sends to Alice
+        Alice computes a^-1 mod q and computes w = z^(a^-1) mod p and sends w to Bob
+        ???
+```
+This question is actually not very hard. You just need to substitute in everything and see if you get M^x1 g^x2. I will do this in class, because it is easier to do on the whiteboard, but again, just workout what `w` is
+and the rest should be obvious.
 
 ## Question 4
 
