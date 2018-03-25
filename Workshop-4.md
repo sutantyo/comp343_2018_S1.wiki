@@ -213,10 +213,10 @@ For part (d), for Bob to send a message to Alice in a randomised way, he can do 
 1. Compute r = g^k and C = M x h1^k
 2. Send (r,C) to Alice, but **not** k
 
-Can you work out how Alice can decrypt the message?
+Can you work out how Alice can decrypt the message? Hint: Alice knows n1.
 
 <!--- 
-The cipher is C = M * h1^k = M * g^(n1*k) = M * r^n1, so Alice need to divide by r^n1.
+The cipher is C = M * h1^k = M * g^(n1*k) = M * r^n1, so Alice need to divide by r^n1 = (g^k)^n1.
 --> 
 
 ## Question 5
