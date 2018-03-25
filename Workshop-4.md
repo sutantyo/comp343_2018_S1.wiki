@@ -129,9 +129,17 @@ p, 2p, 3p, ..., (q-1)p
 ```
 So in total there are (p+q-2) possibilities out of N numbers. If p and q are roughly N^(1/2), then your probability of choosing one of these numbers if 2 * N^(1/2) / N = 2 / N^(1/2) ... which is not an improvement over trial division. It is still an O(N^(1/2)) algorithm, maybe with a slightly better constant, but not much.
 
-### The tortoise and the hare
+### 4. The tortoise and the hare
 
-So the secret sauce is to have a structured method to generate a pair of numbers
+So we learnt that picking two numbers randomly, even while using GCD, is not really an improvement over the trial division.
+In fact this is the major difference between `rho.gp` and `rho2.gp` from your tutorial question. If you just pick numbers randomly, then it is actually the same order of complexity as trial division. 
+
+The secret sauce of Pollard's rho algorithm is to have a structured method to generate pairs of numbers, namely the sequence
+```
+f(x) = x^2 + 1 modulo N      # the tortoise
+f(y) = (y^2+1)^2+1 modulo N  # the hare
+```
+Now, if you fire off these two sequences, starting from x = y = 2, and at one stage you have GCD(N,x-y) > 1, what does this mean?
 
 I think the best way to understand how this algorithm works is to use an actual example. Suppose we want to factorise N = 7171 = 71 * 101. Consider these two sequences:
 ```
@@ -140,15 +148,19 @@ f(x) = x^2 + 1 mod 7171
 g(x) = f(f(x)) = (x^2+1)^2+1 mod N 
  26 -> 6557 -> 6347 -> 2218 -> 4936 -> 4560 ->  375 -> 4389 -> 5471
 ```
-Since GCD(5471-219,7171) = 101, we just found that 101 is a divisor of 7171! If this is the case, then this means there is a repetition modulo 101 (i.e. 219 mod 101 == 5471 mod 101). 
-Notice that if you reduce them modulo 101:
+Since GCD(5471-219,7171) = 101, we just found that 101 is a divisor of 7171!  
+
+Now, from birthday paradox, if you have N values, the number of iterations you need before you find a repetition is O(N^(1/2)), i.e. you expect to find a collision after N^(1/2) iterations. However, do you actually have N values in the sequence?
+
+What happens if you reduce it modulo 101?
+
 ```
 f(x) = x^2 + 1 mod 101
   5 -> 26 -> 71 -> 93 -> 65 -> 85 -> 55 -> 97 -> 17 
 g(x) = f(f(x)) = (x^2+1)^2+1 mod 101 
  26 -> 93 -> 85 -> 97 -> 88 -> 15 -> 72 -> 46 -> 17
 ```
-So in fact the complexity of Pollard's rho algorithm is not O(sqrt(N)) because it depends on a much shorter cycle, namely the sequence of integers modulo p, where p is the smaller of the prime divisors.
+So in fact the complexity of Pollard's rho algorithm is not O(N^(1/2)) because it depends on a much shorter cycle, namely the sequence of integers modulo p, where p is the smaller of the prime divisors. It is actually O(N^(1/4))
 
 By the way, here are the PARI code that you need to compare:
 ```
