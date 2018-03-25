@@ -249,9 +249,11 @@ Maybe it is best to use an example for this. Say p1 = 6359 = 2 * 11 * 17^2 + 1, 
 13^n = 5360 mod 6359
 ```
 (the answer is n = 1200 by the way). 
-One option is to just brute force this with all 6359 numbers. What Silver-Pohlig-Hellman noticed is that, you can instead perform two smaller operations:
+One option is to just brute force this with all 6359 numbers. What Silver-Pohlig-Hellman noticed is that, you can instead perform three smaller operations:
+
+(All operations are done modulo 6359)
 ```
-g_s = 13^((6359-1)/17) = 13^374 = 1855
+g_s = 13^((6359-1)/17) = 13^374 = 1855 
 h_s = 5360^((6359-1)/17) = 5360^374 = 3417
 
 i.e. we need to solve 1855^n = 3417 mod 6359
@@ -264,5 +266,32 @@ and similarly
 g_t = 13^((6359-1)/11) = 13^578 = 1435
 h_t = 5360^((6359-1)/11) = 5360^578 = 1435
 
+solve 1435^n = 1435 
 answer n = 1
 ```
+Finally, we need to do this modulo 2:
+```
+g_u = 13^((6359-1)/2) = 13^3179 = 6358 
+h_u = 13^((6359-1)/2) = 5360^3179 = 1
+
+solve 13^6358 = 1
+answer n = 0
+```
+
+So now we know that the exponent is
+```
+10 mod 17
+ 1 mod 11
+ 0 mod 2
+```
+Actually, I need to cheat a bit, because to use Chinese Remainder Theorem properly, we need modulo 289:
+```
+44 mod 289
+ 1 mod  11
+ 0 mod   2
+```
+and using Chinese remainder theorem in PARI:
+```
+chinese(Mod(0,2),chinese(Mod(44,289),Mod(1,11)))
+```
+you should get 1200 as the answer.
