@@ -295,3 +295,7 @@ and using Chinese remainder theorem in PARI:
 chinese(Mod(0,2),chinese(Mod(44,289),Mod(1,11)))
 ```
 you should get 1200 as the answer.
+
+As far as I know, you don't need to memorise how Silver-Pohlig-Hellman works, but I don't think the concept is that hard (although I admit I don't have it memorised, and it took me some time to write these notes). 
+
+The understanding you need to have here is that making it 3000 bits is not really making it much more secure because in the end, you only need to find discrete log of a 1000 bit number. 
