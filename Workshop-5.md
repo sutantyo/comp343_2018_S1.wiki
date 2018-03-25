@@ -8,7 +8,9 @@ DSA Parameters:
 ```
    p prime of size 2048 bits 
    q prime of size 224 bits, q | (p-1)
-   g an integer mod p with order q, i.e. g^q = 1 mod p
+
+   g = gamma^((p-1)/q) mod p such that g != 1 mod p
+   that is, g an integer mod p with order q, i.e. g^q = 1 mod p
 ```
 I think the lecture notes is a bit cryptic here: it says you should choose gamma such that gamma^((p-1)/q) != 1 mod p and then set g = gamma^((p-1)/q, but I said above that g should be of order q. Sounds schizophrenic. 
 
