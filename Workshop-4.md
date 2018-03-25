@@ -246,16 +246,23 @@ and the question is asking which one is more secure.
 
 Maybe it is best to use an example for this. Say p1 = 6359 = 2 * 11 * 17^2 + 1, and we want to break
 ```
-3^n = 152 mod 6359
+13^n = 5360 mod 6359
 ```
+(the answer is n = 1200 by the way). 
 One option is to just brute force this with all 6359 numbers. What Silver-Pohlig-Hellman noticed is that, you can instead perform two smaller operations:
 ```
-3^n1 = 152 mod 11 
-3^n2 = 152 mod 17
+g_s = 13^((6359-1)/17) = 13^374 = 1855
+h_s = 5360^((6359-1)/17) = 5360^374 = 3417
+
+i.e. we need to solve 1855^n = 3417 mod 6359
+and there are only 17 possibilities for n!
+
+answer n = 10
 ```
-or more easily
+and similarly
 ```
-3^n1 =  9 mod 11
-3^n2 = 16 mod 17
+g_t = 13^((6359-1)/11) = 13^578 = 1435
+h_t = 5360^((6359-1)/11) = 5360^578 = 1435
+
+answer n = 1
 ```
-Obviously n1 = 2 and using `znlog(16,Mod(3,17))` in PARI gives you n2 = 8. 
