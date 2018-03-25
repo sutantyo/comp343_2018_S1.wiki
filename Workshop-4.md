@@ -110,7 +110,9 @@ So let's do that. Instead of picking x, let's pick two numbers x1 and x2, and tr
 
 This is exactly birthday paradox: if I take n people, then the chance of someone having same birthday with me is pretty low. However, out of those n people, what is the probability that two people have the same birthday? Should be significantly higher.
 
-Unfortunately in this case, you are taking pairs out of N numbers (N^2 total pairs), whereas before you are taking one from N^(1/2) numbers. So ultimately it's actually worse (this is why I swapped (2) and (3) in the tutorial). I don't want to delve too much into this because this is not a course on probability, and besides, we are going to make the algorithm better soon. If the first two sentences of this paragraph makes sense, good on you, if not, don't worry about it. 
+Unfortunately in this case, you are taking pairs out of N numbers (N^2 total pairs) at random, whereas before you are taking one from N^(1/2) numbers. So ultimately it's NOT using birthday paradox, and it is actually worse than trial division (this is why I swapped (2) and (3) in the tutorial). I don't want to delve too much into this because this is not a course on probability, and besides, we are going to make the algorithm better soon. If the first two sentences of this paragraph makes sense, good on you, if not, don't worry about it. 
+
+By the way, with birthday paradox, if you have a total N items, you expect to find a match after picking N^(1/2) of them.
 
 ### 3. Adding GCD into the mix
 
@@ -118,8 +120,7 @@ We can try to do better by using the GCD operation. If we perform
 ```
 GCD(N,x1-x2)
 ```
-then what are the chances that we will choose (x1-x2) that is divisible by either p or q (so that GCD(N,x1-x2) = p or q)?
-The integers between 2 and N-1 divisible by q are
+then what are the chances that we will choose (x1-x2) that is divisible by either p or q (so that GCD(N,x1-x2) = p or q)? The integers between 2 and N-1 divisible by q are
 ```
 q, 2q, 3q, ..., (p-1)q
 ```
