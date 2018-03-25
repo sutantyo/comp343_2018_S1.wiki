@@ -244,4 +244,18 @@ p2 such that p2 - 1 = 2 * t * u   (100 bits * 1000 bits ~ 1100 bits)
 ```
 and the question is asking which one is more secure.
 
-
+Maybe it is best to use an example for this. Say p1 = 6359 = 2 * 11 * 17^2 + 1, and we want to break
+```
+3^n = 152 mod 6359
+```
+One option is to just brute force this with all 6359 numbers. What Silver-Pohlig-Hellman noticed is that, you can instead perform two smaller operations:
+```
+3^n1 = 152 mod 11 
+3^n2 = 152 mod 17
+```
+or more easily
+```
+3^n1 =  9 mod 11
+3^n2 = 16 mod 17
+```
+Obviously n1 = 2 and using `znlog(16,Mod(3,17))` in PARI gives you n2 = 8. 
