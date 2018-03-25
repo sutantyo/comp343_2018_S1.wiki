@@ -82,11 +82,56 @@ For the answer, you need to pad the binary string with 1 character at the start.
 
 ## Question 3
 
-Question 3 is about the correct implementation of Pollard's rho method for integer factorisation. If you need more information than what is given at the lecture notes, then you can check out the wikipedia page: https://en.wikipedia.org/wiki/Pollard%27s_rho_algorithm, but I much prefer the explanation here: https://www.cs.colorado.edu/~srirams/courses/csci2824-spr14/pollardsRho.html (you can skip a lot of the mathematics). 
+Question 3 is about the correct implementation of Pollard's rho method for integer factorisation. If you need more information than what is given at the lecture notes, then you can check out the explanation here: https://www.cs.colorado.edu/~srirams/courses/csci2824-spr14/pollardsRho.html (you can skip a lot of the mathematics). 
 
 As noted on those pages, this algorithm is based on Floyd's cycle finding algorithm (the hare and the tortoise): https://en.wikipedia.org/wiki/Cycle_detection#Floyd's_Tortoise_and_Hare
 
-Remember the birthday paradox? You don't need to work out why, but on average, you should be able to find a collision after O(sqrt(N)) pairs (the link above has a detailed explanation on why this is).
+I went through a run down of the Pollard's rho algorithm in the tutorial in 4 main steps. Hopefully you get the idea from the lecture/tutorial, and here are some notes to help you remind yourself:
+
+Remember, our goal is to factorise N = p*q, where p and q are primes.
+
+### 1. Trial division
+
+The naive way of finding the prime factors is trial division, i.e. dividing by every number from 2 to N^(1/2). Note however that only two numbers in this range actually divides N, namely p and q. So if you were to draw an integer x randomly, and compute
+```
+N/x
+```
+the chance of choosing either x = p or x = q is 2 / N^(1/2). So this is an O(N^(1/2)) algorithm.
+
+### 2. Enter the birthday paradox
+
+**note: in the tutorial I swapped the (2) and (3), but I realise now that it probably makes more sense to do this part first. In the end, it doesn't really matter because both steps are enhancements that makes the Pollard rho algorithm**
+
+Remember the birthday paradox? If we were only to pick one number p or q that can divide N, then the chance is just 2 / N^(1/2) as outlined above. However, how about if we pick two numbers at random and find the difference instead? Instead of picking p, how many numbers have difference of p? 
+
+For example, 71 x 101 = 7171. Only 71 and 101 divides 7171, 2 out of N numbers. However, (89-18) divides 7171, so does (5041-4070), and many many other combinations. 
+
+So let's do that. Instead of picking x, let's pick two numbers x1 and x2, and try their difference (x1-x2).
+
+This is exactly birthday paradox: if I take n people, then the chance of someone having same birthday with me is pretty low. However, out of those n people, what is the probability that two people have the same birthday? Should be significantly higher.
+
+Unfortunately in this case, you are taking pairs out of N numbers (N^2 total pairs), whereas before you are taking one from N^(1/2) numbers. So ultimately it's actually worse (this is why I swapped (2) and (3) in the tutorial). I don't want to delve too much into this because this is not a course on probability, and besides, we are going to make the algorithm better soon. If the first two sentences of this paragraph makes sense, good on you, if not, don't worry about it. 
+
+### 3. Adding GCD into the mix
+
+We can try to do better by using the GCD operation. If we perform
+```
+GCD(N,x1-x2)
+```
+then what are the chances that we will choose (x1-x2) that is divisible by either p or q (so that GCD(N,x1-x2) = p or q)?
+The integers between 2 and N-1 divisible by q are
+```
+q, 2q, 3q, ..., (p-1)q
+```
+and similarly the integers between 2 and N-1 divisible by p are
+```
+p, 2p, 3p, ..., (q-1)p 
+```
+So in total there are (p+q-2) possibilities out of N numbers. If p and q are roughly N^(1/2), then your probability of choosing one of these numbers if 2 * N^(1/2) / N = 2 / N^(1/2) ... which is not an improvement over trial division. It is still an O(N^(1/2)) algorithm, maybe with a slightly better constant, but not much.
+
+### The tortoise and the hare
+
+So the secret sauce is to have a structured method to generate a pair of numbers
 
 I think the best way to understand how this algorithm works is to use an actual example. Suppose we want to factorise N = 7171 = 71 * 101. Consider these two sequences:
 ```
