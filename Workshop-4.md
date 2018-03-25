@@ -237,7 +237,11 @@ h_t = h^{(p-1)/t} = g^{n(p-1)/t} = g_t^n
 ```
 You can solve for `h_s = g_s^n` and `h_t = g_t^n` and then use Chinese remainder theorem to find the answer modulo p.
 
-
-
+So for Q5 you are faced with two scenarios:
+```
+p1 such that p1 - 1 = 2 * r * s^2 (1024 bits * 1024 bits * 1024 bits ~ 3000 bits)
+p2 such that p2 - 1 = 2 * t * u   (100 bits * 1000 bits ~ 1100 bits)
+```
+and the question is asking which one is more secure.
 
 
