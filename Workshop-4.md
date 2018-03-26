@@ -235,16 +235,18 @@ h_s = h^{(p-1)/s} = g^{n(p-1)/s} = g_s^n
 g_t = g^{(p-1)/t} (of order t)
 h_t = h^{(p-1)/t} = g^{n(p-1)/t} = g_t^n
 ```
-You can solve for `h_s = g_s^n` and `h_t = g_t^n` and then use Chinese remainder theorem to find the answer modulo p.
+You can solve for `h_s = g_s^n` and `h_t = g_t^n` and then use Chinese remainder theorem to find the answer modulo p. 
 
 So for Q5 you are faced with two scenarios:
 ```
 p1 such that p1 - 1 = 2 * r * s^2 (1024 bits * 1024 bits * 1024 bits ~ 3000 bits)
 p2 such that p2 - 1 = 2 * t * u   (100 bits * 1000 bits ~ 1100 bits)
 ```
-and the question is asking which one is more secure.
+and the question is asking which one is more secure. From the lecture notes, you can see that the security of ElGamal depends on the largest prime divisor of (p-1). 
 
-Maybe it is best to use an example for this. Say p1 = 6359 = 2 * 11 * 17^2 + 1, and we want to break
+What I'm about to do now is to show you exactly why, using Silver-Pohlig-Hellman algorithm. Don't be concerned about the mathematics, because I don't think you will be required to know this for the exam. 
+
+I think it is best to use an example for this. Say p1 = 6359 = 2 * 11 * 17^2 + 1, and we want to break
 ```
 13^n = 5360 mod 6359
 ```
@@ -296,6 +298,6 @@ chinese(Mod(0,2),chinese(Mod(44,289),Mod(1,11)))
 ```
 you should get 1200 as the answer.
 
-As far as I know, you don't need to memorise how Silver-Pohlig-Hellman works, but I don't think the concept is that hard (although I admit I don't have it memorised, and it took me some time to write these notes). 
+Again, as far as I know, you don't need to memorise how Silver-Pohlig-Hellman works, but I don't think the concept is that hard (although I admit I don't have it memorised, and it took me some time to write these notes). 
 
-The understanding you need to have here is that making it 3000 bits is not really making it much more secure because in the end, you only need to find discrete log of a 1000 bit number. 
+The understanding you need to have here is that making it 3000 bits is not really making it much more secure because in the end, you only need to find discrete log of a 1000 bit number, because the security of ElGamal depends on the largest divisor of (p-1).
