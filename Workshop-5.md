@@ -19,7 +19,7 @@ In fact, what happens is, you try random values of g, until you don't get a 1 (b
 Each user then computes the private and public keys (just like ElGamal):
 ```
    a, 0 < a < q,  secret key
-   h_a = g^a,     public key
+   h_a = y^a,     public key
 ```
 Signing:
 ```
