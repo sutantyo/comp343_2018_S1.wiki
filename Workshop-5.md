@@ -9,22 +9,22 @@ DSA Parameters:
    p prime of size 2048 bits 
    q prime of size 224 bits, q | (p-1)
 
-   g = gamma^((p-1)/q) mod p such that g != 1 mod p
-   that is, g an integer mod p with order q, i.e. g^q = 1 mod p
+   y = g^((p-1)/q) mod p such that g != 1 mod p
+   that is, y is an integer mod p with order q, i.e. y^q = 1 mod p
 ```
-I think the lecture notes is a bit cryptic here: it says you should choose gamma such that gamma^((p-1)/q) != 1 mod p and then set g = gamma^((p-1)/q, but I said above that g should be of order q. Sounds schizophrenic. 
+I think the lecture notes is a bit cryptic here: it says you should choose g such that g^((p-1)/q) != 1 mod p and then set y = g^((p-1)/q. It sounds like you don't want g to be of order q, but at the same time I said above that y is of order q. 
 
-In fact, what happens is, you try random values of gamma, until you don't get a 1 (because g = 1 would be useless). If you pick a random gamma, and then gamma^((p-1)/q) is some integer, then you know this has order q. 
+In fact, what happens is, you try random values of g, until you don't get a 1 (because y = 1 would be useless). If you pick a random y, and y^((p-1)/q) is some integer != 1, then you know y has order q, and you can use it.
 
 Each user then computes the private and public keys (just like ElGamal):
 ```
-   a - secret key, 0 < a < q
-   h_a = g^a - public key
+   a, 0 < a < q,  secret key
+   h_a = g^a,     public key
 ```
 Signing:
 ```
   Generate random k, 0 < k < q
-  Compute r = [g^k mod p] mod q
+  Compute r = [y^k mod p] mod q
   Compute s = [k^-1 (H(m) + ar)] mod q    where H(m) is a hash function
   Sends (r,s) as signature of M
 ```
@@ -133,4 +133,49 @@ By the way, the Bank's private key d is 591054473 (see if you can work out how t
 
 I'll let you work out what happens if Alice an encrypted message FOR the bank TO the bank, i.e. Alice sends M^e.
 
-## Question 5
+## Question 5 (still a mess, will update later this week)
+
+Reference: https://en.wikipedia.org/wiki/Shamir%27s_Secret_Sharing
+
+Shamir's Secret Sharing scheme is based on Lagrange polynomial interpolation. Basically, if you have 3 points on a plane, then you can define a quadratic equation. If you have 4 points, you can define a cubic equation, and so on.
+
+In the exercise, you are given a (3,10)-Shamir's secret sharing scheme, so any 3 points will be able to reconstruct the polynomial (which is going to be a quadratic). The formula is actually not that bad. I'm going to use a much smaller example in the lecture notes:
+
+Say our secret polynomial is 
+```
+P(x) = 2x^2 + 3x + 5 mod 7
+```
+And the shares are (1,3), (3,4), (5,0), (2,5), (4,0), (6,4). 
+
+Let's use (1,3), (3,4), and (6,4), that is
+```
+x1 = 1, y1 = 3
+x2 = 3, y2 = 4
+x3 = 6, y3 = 4
+```
+
+The equation to construct is
+```
+( x-x2)( x-x3)       ( x-x1)( x-x3)      ( x-x1)( x-x2)
+-------------- y1 +  -------------- y2 + -------------- y3
+(x1-x2)(x1-x3)       (x2-x1)(x2-x3)      (x3-x1)(x3-x2)
+```
+which is, after substituting and some work
+```
+(5x^2 + 4x + 6) 
+```
+```
+(x^2 + 5x + 4) + (4x^2 + 3) + (4x^2 + 5x + 5) = 2x^2 + 3x + 5
+```
+Similarly for the tutorial question, you can use (x3,s3), (x6,s6), (x9,s9). The first equation is going to be
+```
+(x -x6)(x -x9)
+-------------- 
+(x3-x6)(x3-x9)
+```
+and this is (x^2 - (x6+x9)x + x6*x9) / ((x3-x6)(x3-x9)) = 
+
+
+
+
+
