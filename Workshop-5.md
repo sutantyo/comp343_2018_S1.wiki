@@ -33,14 +33,14 @@ Verification:
   Compute w = s^-1 mod q
           u1 = (H(m)w) mod q
           u2 = rw mod q
-          v = [(g^u1 h_a^u2) mod p] mod q
+          v = [(y^u1 h_a^u2) mod p] mod q
   Accept if v = r
 ```
 To see how this works is actually pretty simple. Just expand `v` and see that it matches `r`. Namely
 ```
-v = g^( (H(m)+ar)/s ) mod q
-  = g^( (H(m)+ar)/H(m)+ar * k ) mod q
-  = g^k mod q
+v = y^( (H(m)+ar)/s ) mod q
+  = y^( (H(m)+ar)/H(m)+ar * k ) mod q
+  = y^k mod q
 ```
 
 ## Question 2
