@@ -9,7 +9,7 @@ DSA Parameters:
    p prime of size 2048 bits 
    q prime of size 224 bits, q | (p-1)
 
-   y = g^((p-1)/q) mod p such that g != 1 mod p
+   y = g^((p-1)/q) mod p such that g^((p-1)/2) != 1 mod p
    that is, y is an integer mod p with order q, i.e. y^q = 1 mod p
 ```
 I think the lecture notes is a bit cryptic here: it says you should choose g such that g^((p-1)/q) != 1 mod p and then set y = g^((p-1)/q. It sounds like you don't want g to be of order q, but at the same time I said above that y is of order q. 
