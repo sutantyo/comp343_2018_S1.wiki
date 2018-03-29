@@ -50,13 +50,13 @@ Here we are introducing a new cryptosystem based on elliptic curves, which you m
 ElGamal works on the group of (integers modulo p) under the (integer multiplication) binary operator
 ECC works on the group of (points on a curve) under the (point addition) binary operator
 
-What are these points? Well, a curve is defined on an (x,y)-plane, so the elements of this group are points like (3,12), (27,7), (24,17), which are all elements on 
+What are these points? Well, a curve is defined on an (x,y)-plane, so the elements of this group are points like (12,23), (21,30), (10,1), which are all elements on 
 
-> y^2 = x^3 + x + 1
+> y^2 = x^3 + x + 1  mod 101
 
 Not all points are on this curve, for example (4,4), (4,5), etc. are not on this curve, because it doesn't satisfy the equation. 
 
-What about the binary operator? Is (3,12) + (27,7) = (30,19)? Nope. The **point addition** operation is special but you don't have to worry about it. What you need to care is just that this operator makes a group, so that if you add any point on the curve to any other point on the curve, you will get another point on the curve - remember that a group is closed (the sum is (75,3) by the way ... how? PARI tells me so).
+What about the binary operator? Is (12,23) + (21,30) = (33,53)? Nope. The **point addition** operation is special but you don't have to worry about it. What you need to care is just that this operator makes a group, so that if you add any point on the curve to any other point on the curve, you will get another point on the curve - remember that a group is closed (the sum is (10,1) by the way ... how? PARI tells me so).
 
 The main operation in ElGamal is multiplication, but of course you do multiplication many many times. So if you have an element g modulo p, and can write 
 ```
