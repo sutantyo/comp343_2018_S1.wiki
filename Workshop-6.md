@@ -56,5 +56,5 @@ You will be asked to enter a password (the secret key). The decryption step is a
 
 For GnuPG level of trusts, the following SO threads might be useful:
 
-https://security.stackexchange.com/questions/69062/what-is-the-difference-between-full-and-ultimate-trust/69063
-https://security.stackexchange.com/questions/41208/what-is-the-exact-meaning-of-this-gpg-output-regarding-trust
+* https://security.stackexchange.com/questions/69062/what-is-the-difference-between-full-and-ultimate-trust/69063
+* https://security.stackexchange.com/questions/41208/what-is-the-exact-meaning-of-this-gpg-output-regarding-trust
