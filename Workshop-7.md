@@ -1,6 +1,6 @@
 The topic of today's workshop is password cracking. The notes on iLearn gave instructions on using Ophcrack, but since Ophcrack works best for Windows, I thought I'd run hashcat instead. Note that you need to download the source for Ophcrack and compile it yourself if you are using Mac/Linux.
 
-### The hashes
+### Hash Cracking
 
 The following are the hashes that you need to crack. These are Windows hashes, so they use NTLM.
 ```
@@ -29,6 +29,16 @@ or using brute force:
 ```
 hashcat -a 3 -m 0 md5.txt ?a?a?a?a?a -o md5.solve --potfile-disable
 ```
+
+### More PGP
+
+One of the tutorial task in the coming weeks require you to send me signed and encrypted email using GPG and S/MIME. Might as well get these out of the way now. For the GPG part, you need to do the following. Instructions are on the previous week's wiki.
+
+1. Generate GPG keypair
+2. Send signed email using PGP
+3. Upload PGP key
+4. Obtain my key (grab the Comp343 2018 one)
+5. Send me an encrypted email
 
 ### Rainbow Tables
 
