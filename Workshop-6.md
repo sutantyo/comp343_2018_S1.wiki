@@ -20,6 +20,14 @@ where "email" is the email associated with a key (you can use username as well, 
 ```
 gpg --export -a "email" > public.key
 ```
+And to import key:
+```
+gpg --import otherkey.asc
+```
+You can export secret key, but I wouldn't recommend it?
+```
+gpg --output mysecretkey.pem --armor --export-secret-keys "email"
+```
 
 ### Deleting a key pair:
 In case you ignore the above and use `gpg --gen-key` anyway, then you can delete whatever key you created using
@@ -58,3 +66,26 @@ For GnuPG level of trusts, the following SO threads might be useful:
 
 * https://security.stackexchange.com/questions/69062/what-is-the-difference-between-full-and-ultimate-trust/69063
 * https://security.stackexchange.com/questions/41208/what-is-the-exact-meaning-of-this-gpg-output-regarding-trust
+
+
+### Communicating with SKS keyserver
+
+In later weeks you will be required to post your public key online (as well as obtaining my public key). 
+
+The main pool is at: http://pool.sks-keyservers.net/. To get my public key, make sure it is the one with 2018 S1 Comp343 on it.
+
+You can do this from your GPG key manager as well (GNU keychain), or from the command line:
+
+To search the server for a key:
+```
+gpg --keyserver pool.sks-keyservers.net --search-keys <search string>
+```
+or, if you know the key id:
+```
+gpg --keyserver pool.sks-keyservers.net --recv-key <key id>
+```
+to upload your key
+```
+gpg --keyserver pool.sks-keyservers.net --send-key <key id>
+```
+
