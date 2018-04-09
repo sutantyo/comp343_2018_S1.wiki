@@ -72,7 +72,7 @@ For GnuPG level of trusts, the following SO threads might be useful:
 
 In later weeks you will be required to post your public key online (as well as obtaining my public key). 
 
-The main pool is at: http://pool.sks-keyservers.net/. To get my public key, make sure it is the one with 2018 S1 Comp343 on it.
+The main pool is at: http://pool.sks-keyservers.net:11371/. To get my public key, make sure it is the one with 2018 S1 Comp343 on it.
 
 You can do this from your GPG key manager as well (GNU keychain), or from the command line:
 
