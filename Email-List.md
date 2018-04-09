@@ -1,7 +1,55 @@
+Akash Chabhadia
+
+* [ ] GPG keypair
+* [ ] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+
+Alistair Dann
+
+* [ ] GPG keypair
+* [ ] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+
+Allan Dominguez
+
+* [ ] GPG keypair
+* [ ] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+
+Andrew McBlane
+
+* [ ] GPG keypair
+* [ ] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+
 Anthony Johansen-Barr
 
 * [x] GPG keypair
 * [x] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+
+Basher Al-Taey
+
+* [ ] GPG keypair
+* [ ] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+
+Bradley Hely
+
+* [ ] GPG keypair
+* [ ] Send signed email
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
@@ -22,6 +70,62 @@ Chun Hin Ho
 * [ ] Obtain public key
 * [ ] Send encrypted email
 
+Colin Woollard
+
+* [ ] GPG keypair
+* [ ] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+
+Cong Trinh
+
+* [ ] GPG keypair
+* [ ] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+
+Donal Leonard
+
+* [ ] GPG keypair
+* [ ] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+
+Edgar Alvarez
+
+* [ ] GPG keypair
+* [ ] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+
+Einar Snorrason
+
+* [ ] GPG keypair
+* [ ] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+
+Elie Ajaka
+
+* [ ] GPG keypair
+* [ ] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+
+Evan Hollins
+
+* [ ] GPG keypair
+* [ ] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+
 Finneas Buick
 
 * [x] GPG keypair
@@ -38,6 +142,38 @@ Gayathri Rajan
 * [x] Obtain public key
 * [x] Send encrypted email
 
+Jack Jensen
+
+* [ ] GPG keypair
+* [ ] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+
+Jacobus van Staden
+
+* [ ] GPG keypair
+* [ ] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+
+James Goddard
+
+* [ ] GPG keypair
+* [ ] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+
+Jorge Mitac-Jara
+
+* [ ] GPG keypair
+* [ ] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+
 Katie Wang
 
 * [x] GPG keypair
@@ -46,6 +182,22 @@ Katie Wang
 * [x] Obtain public key
 * [x] Send encrypted email
 
+Kelvin Liu
+
+* [ ] GPG keypair
+* [ ] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+
+Komron Magharehabed
+
+* [ ] GPG keypair
+* [ ] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+
 Lauren Eldershaw
 
 * [x] GPG keypair
@@ -53,6 +205,31 @@ Lauren Eldershaw
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+
+Sean Brennan
+
+* [ ] GPG keypair
+* [ ] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+
+Tam Du
+
+* [ ] GPG keypair
+* [ ] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+
+Tristan Bongolan
+
+* [ ] GPG keypair
+* [ ] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+
 
 Random person
 
