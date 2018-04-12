@@ -16,11 +16,11 @@ Alistair Dann
 
 Allan Dominguez
 
-* [ ] GPG keypair
-* [ ] Send signed email
-* [ ] GPG key uploaded
-* [ ] Obtain public key
-* [ ] Send encrypted email
+* [x] GPG keypair
+* [x] Send signed email
+* [x] GPG key uploaded
+* [x] Obtain public key
+* [x] Send encrypted email
 
 Andrew McBlane
 
@@ -192,11 +192,11 @@ Kelvin Liu
 
 Komron Magharehabed
 
-* [ ] GPG keypair
-* [ ] Send signed email
-* [ ] GPG key uploaded
-* [ ] Obtain public key
-* [ ] Send encrypted email
+* [x] GPG keypair
+* [x] Send signed email
+* [x] GPG key uploaded
+* [x] Obtain public key
+* [x] Send encrypted email
 
 Lauren Eldershaw
 
