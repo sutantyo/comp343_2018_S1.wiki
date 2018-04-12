@@ -202,9 +202,9 @@ Lauren Eldershaw
 
 * [x] GPG keypair
 * [x] Send signed email
-* [ ] GPG key uploaded
-* [ ] Obtain public key
-* [ ] Send encrypted email
+* [x] GPG key uploaded
+* [x] Obtain public key
+* [x] Send encrypted email
 
 Matthew Seretta
 
