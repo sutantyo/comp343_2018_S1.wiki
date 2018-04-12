@@ -120,11 +120,11 @@ Elie Ajaka
 
 Evan Hollins
 
-* [ ] GPG keypair
-* [ ] Send signed email
-* [ ] GPG key uploaded
-* [ ] Obtain public key
-* [ ] Send encrypted email
+* [x] GPG keypair
+* [x] Send signed email
+* [x] GPG key uploaded
+* [x] Obtain public key
+* [x] Send encrypted email
 
 Finneas Buick
 
@@ -202,6 +202,22 @@ Lauren Eldershaw
 
 * [x] GPG keypair
 * [x] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+
+Matthew Seretta
+
+* [ ] GPG keypair
+* [ ] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+
+Oscar Gardner
+
+* [ ] GPG keypair
+* [ ] Send signed email
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
