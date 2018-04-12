@@ -136,9 +136,9 @@ Finneas Buick
 
 Gayathri Rajan
 
-* [ ] GPG keypair
-* [ ] Send signed email
-* [ ] GPG key uploaded
+* [x] GPG keypair
+* [x] Send signed email
+* [x] GPG key uploaded
 * [x] Obtain public key
 * [x] Send encrypted email
 
