@@ -46,10 +46,26 @@ Basher Al-Taey
 * [ ] Obtain public key
 * [ ] Send encrypted email
 
+Benjamin Taylor
+
+* [x] GPG keypair
+* [x] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+
 Bradley Hely
 
 * [ ] GPG keypair
 * [ ] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+
+Cal Vin Khor
+
+* [x] GPG keypair
+* [x] Send signed email
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
@@ -222,13 +238,29 @@ Oscar Gardner
 * [ ] Obtain public key
 * [ ] Send encrypted email
 
-Sean Brennan
+Quang Thuan
 
 * [ ] GPG keypair
 * [ ] Send signed email
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+
+Reshma Abraham
+
+* [ ] GPG keypair
+* [ ] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+
+Sean Brennan
+
+* [x] GPG keypair
+* [x] Send signed email
+* [x] GPG key uploaded
+* [x] Obtain public key
+* [x] Send encrypted email
 
 Tam Du
 
