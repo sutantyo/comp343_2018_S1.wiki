@@ -52,9 +52,9 @@ Anthony Johansen-Barr
 * [x] GPG key uploaded
 * [x] Obtain public key
 * [x] Send encrypted email
-* [ ] Generate SMIME certificate 
-* [ ] Send SMIME signed email
-* [ ] Send SMIME encrypted email
+* [x] Generate SMIME certificate 
+* [x] Send SMIME signed email
+* [x] Send SMIME encrypted email
 
 Basher Al-Taey
 
@@ -72,12 +72,12 @@ Benjamin Taylor
 
 * [x] GPG keypair
 * [x] Send signed email
-* [ ] GPG key uploaded
-* [ ] Obtain public key
-* [ ] Send encrypted email
-* [ ] Generate SMIME certificate 
-* [ ] Send SMIME signed email
-* [ ] Send SMIME encrypted email
+* [x] GPG key uploaded
+* [x] Obtain public key
+* [x] Send encrypted email
+* [x] Generate SMIME certificate 
+* [x] Send SMIME signed email
+* [x] Send SMIME encrypted email
 
 Bradley Hely
 
@@ -105,12 +105,12 @@ Christopher Simons:
 
 * [x] GPG keypair
 * [x] Send signed email
-* [ ] GPG key uploaded
-* [ ] Obtain public key
-* [ ] Send encrypted email
-* [ ] Generate SMIME certificate 
-* [ ] Send SMIME signed email
-* [ ] Send SMIME encrypted email
+* [x] GPG key uploaded
+* [x] Obtain public key
+* [x] Send encrypted email
+* [x] Generate SMIME certificate 
+* [x] Send SMIME signed email
+* [x] Send SMIME encrypted email
 
 Chun Hin Ho
 
@@ -136,11 +136,11 @@ Colin Woollard
 
 Cong Trinh
 
-* [ ] GPG keypair
-* [ ] Send signed email
-* [ ] GPG key uploaded
-* [ ] Obtain public key
-* [ ] Send encrypted email
+* [x] GPG keypair
+* [x] Send signed email
+* [x] GPG key uploaded
+* [x] Obtain public key
+* [x] Send encrypted email
 * [ ] Generate SMIME certificate 
 * [ ] Send SMIME signed email
 * [ ] Send SMIME encrypted email
@@ -204,9 +204,9 @@ Finneas Buick
 
 * [x] GPG keypair
 * [x] Send signed email
-* [ ] GPG key uploaded
-* [ ] Obtain public key
-* [ ] Send encrypted email
+* [x] GPG key uploaded
+* [x] Obtain public key
+* [x] Send encrypted email
 * [ ] Generate SMIME certificate 
 * [ ] Send SMIME signed email
 * [ ] Send SMIME encrypted email
@@ -218,9 +218,9 @@ Gayathri Rajan
 * [x] GPG key uploaded
 * [x] Obtain public key
 * [x] Send encrypted email
-* [ ] Generate SMIME certificate 
-* [ ] Send SMIME signed email
-* [ ] Send SMIME encrypted email
+* [x] Generate SMIME certificate 
+* [x] Send SMIME signed email
+* [x] Send SMIME encrypted email
 
 Jack Jensen
 
@@ -273,9 +273,9 @@ Katie Wang
 * [x] GPG key uploaded
 * [x] Obtain public key
 * [x] Send encrypted email
-* [ ] Generate SMIME certificate 
-* [ ] Send SMIME signed email
-* [ ] Send SMIME encrypted email
+* [x] Generate SMIME certificate 
+* [x] Send SMIME signed email
+* [x] Send SMIME encrypted email
 
 Kelvin Liu
 
@@ -306,9 +306,9 @@ Lauren Eldershaw
 * [x] GPG key uploaded
 * [x] Obtain public key
 * [x] Send encrypted email
-* [ ] Generate SMIME certificate 
-* [ ] Send SMIME signed email
-* [ ] Send SMIME encrypted email
+* [x] Generate SMIME certificate 
+* [x] Send SMIME signed email
+* [x] Send SMIME encrypted email
 
 Matthew Seretta
 
@@ -353,6 +353,17 @@ Reshma Abraham
 * [ ] Generate SMIME certificate 
 * [ ] Send SMIME signed email
 * [ ] Send SMIME encrypted email
+
+Reza Homainejad
+
+* [ ] GPG keypair
+* [ ] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+* [x] Generate SMIME certificate 
+* [x] Send SMIME signed email
+* [x] Send SMIME encrypted email
 
 Sean Brennan
 
