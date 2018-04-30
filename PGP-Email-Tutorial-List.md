@@ -5,6 +5,9 @@ Akash Chabhadia
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Alistair Dann
 
@@ -13,6 +16,10 @@ Alistair Dann
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
+
 
 Allan Dominguez
 
@@ -21,22 +28,33 @@ Allan Dominguez
 * [x] GPG key uploaded
 * [x] Obtain public key
 * [x] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
+
+
 
 Andrew McBlane
 
-* [ ] GPG keypair
-* [ ] Send signed email
-* [ ] GPG key uploaded
-* [ ] Obtain public key
-* [ ] Send encrypted email
+* [x] GPG keypair
+* [x] Send signed email
+* [x] GPG key uploaded
+* [x] Obtain public key
+* [x] Send encrypted email
+* [x] Generate SMIME certificate 
+* [x] Send SMIME signed email
+* [x] Send SMIME encrypted email
 
 Anthony Johansen-Barr
 
 * [x] GPG keypair
 * [x] Send signed email
-* [ ] GPG key uploaded
-* [ ] Obtain public key
-* [ ] Send encrypted email
+* [x] GPG key uploaded
+* [x] Obtain public key
+* [x] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Basher Al-Taey
 
@@ -45,6 +63,10 @@ Basher Al-Taey
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
+
 
 Benjamin Taylor
 
@@ -53,6 +75,9 @@ Benjamin Taylor
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Bradley Hely
 
@@ -61,6 +86,9 @@ Bradley Hely
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Cal Vin Khor
 
@@ -69,6 +97,9 @@ Cal Vin Khor
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Christopher Simons:
 
@@ -77,6 +108,9 @@ Christopher Simons:
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Chun Hin Ho
 
@@ -85,6 +119,9 @@ Chun Hin Ho
 * [x] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Colin Woollard
 
@@ -93,6 +130,9 @@ Colin Woollard
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Cong Trinh
 
@@ -101,6 +141,9 @@ Cong Trinh
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Donal Leonard
 
@@ -109,6 +152,9 @@ Donal Leonard
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Edgar Alvarez
 
@@ -117,6 +163,9 @@ Edgar Alvarez
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Einar Snorrason
 
@@ -125,6 +174,9 @@ Einar Snorrason
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Elie Ajaka
 
@@ -133,6 +185,9 @@ Elie Ajaka
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Evan Hollins
 
@@ -141,6 +196,9 @@ Evan Hollins
 * [x] GPG key uploaded
 * [x] Obtain public key
 * [x] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Finneas Buick
 
@@ -149,6 +207,9 @@ Finneas Buick
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Gayathri Rajan
 
@@ -157,6 +218,9 @@ Gayathri Rajan
 * [x] GPG key uploaded
 * [x] Obtain public key
 * [x] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Jack Jensen
 
@@ -165,6 +229,9 @@ Jack Jensen
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Jacobus van Staden
 
@@ -173,6 +240,9 @@ Jacobus van Staden
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 James Goddard
 
@@ -181,6 +251,9 @@ James Goddard
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Jorge Mitac-Jara
 
@@ -189,6 +262,9 @@ Jorge Mitac-Jara
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Katie Wang
 
@@ -197,6 +273,9 @@ Katie Wang
 * [x] GPG key uploaded
 * [x] Obtain public key
 * [x] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Kelvin Liu
 
@@ -205,6 +284,9 @@ Kelvin Liu
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Komron Magharehabed
 
@@ -213,6 +295,9 @@ Komron Magharehabed
 * [x] GPG key uploaded
 * [x] Obtain public key
 * [x] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Lauren Eldershaw
 
@@ -221,6 +306,9 @@ Lauren Eldershaw
 * [x] GPG key uploaded
 * [x] Obtain public key
 * [x] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Matthew Seretta
 
@@ -229,6 +317,9 @@ Matthew Seretta
 * [x] GPG key uploaded
 * [x] Obtain public key
 * [x] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Oscar Gardner
 
@@ -237,6 +328,9 @@ Oscar Gardner
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Quang Thuan
 
@@ -245,6 +339,9 @@ Quang Thuan
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Reshma Abraham
 
@@ -253,6 +350,9 @@ Reshma Abraham
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Sean Brennan
 
@@ -261,6 +361,9 @@ Sean Brennan
 * [x] GPG key uploaded
 * [x] Obtain public key
 * [x] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Tam Du
 
@@ -269,6 +372,9 @@ Tam Du
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Tristan Bongolan
 
@@ -277,6 +383,9 @@ Tristan Bongolan
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 
 Random person
