@@ -378,6 +378,17 @@ Sean Brennan
 
 Tam Du
 
+* [x] GPG keypair
+* [x] Send signed email
+* [x] GPG key uploaded
+* [x] Obtain public key
+* [x] Send encrypted email
+* [x] Generate SMIME certificate 
+* [x] Send SMIME signed email
+* [x] Send SMIME encrypted email
+
+Tristan Bongolan
+
 * [ ] GPG keypair
 * [ ] Send signed email
 * [ ] GPG key uploaded
@@ -387,13 +398,13 @@ Tam Du
 * [ ] Send SMIME signed email
 * [ ] Send SMIME encrypted email
 
-Tristan Bongolan
+Yan Xu
 
-* [ ] GPG keypair
-* [ ] Send signed email
+* [x] GPG keypair
+* [x] Send signed email
 * [ ] GPG key uploaded
-* [ ] Obtain public key
-* [ ] Send encrypted email
+* [x] Obtain public key
+* [x] Send encrypted email
 * [ ] Generate SMIME certificate 
 * [ ] Send SMIME signed email
 * [ ] Send SMIME encrypted email
