@@ -69,14 +69,14 @@ Anthony Johansen-Barr
 
 Basher Al-Taey
 
-* [ ] GPG keypair
-* [ ] Send signed email
-* [ ] GPG key uploaded
-* [ ] Obtain public key
-* [ ] Send encrypted email
-* [ ] Generate SMIME certificate 
-* [ ] Send SMIME signed email
-* [ ] Send SMIME encrypted email
+* [x] GPG keypair
+* [x] Send signed email
+* [x] GPG key uploaded
+* [x] Obtain public key
+* [x] Send encrypted email
+* [x] Generate SMIME certificate 
+* [x] Send SMIME signed email
+* [x] Send SMIME encrypted email
 
 
 Benjamin Taylor
@@ -136,14 +136,14 @@ Chun Hin Ho
 
 Colin Woollard
 
-* [ ] GPG keypair
-* [ ] Send signed email
-* [ ] GPG key uploaded
-* [ ] Obtain public key
-* [ ] Send encrypted email
-* [ ] Generate SMIME certificate 
-* [ ] Send SMIME signed email
-* [ ] Send SMIME encrypted email
+* [x] GPG keypair
+* [x] Send signed email
+* [x] GPG key uploaded
+* [x] Obtain public key
+* [x] Send encrypted email
+* [x] Generate SMIME certificate 
+* [x] Send SMIME signed email
+* [x] Send SMIME encrypted email
 
 Cong Trinh
 
@@ -262,9 +262,9 @@ James Goddard
 * [x] GPG key uploaded
 * [x] Obtain public key
 * [x] Send encrypted email
-* [ ] Generate SMIME certificate 
-* [ ] Send SMIME signed email
-* [ ] Send SMIME encrypted email
+* [x] Generate SMIME certificate 
+* [x] Send SMIME signed email
+* [x] Send SMIME encrypted email
 
 Jorge Mitac-Jara
 
@@ -428,6 +428,9 @@ Random person
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
 Random person
 
@@ -436,4 +439,7 @@ Random person
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
 
