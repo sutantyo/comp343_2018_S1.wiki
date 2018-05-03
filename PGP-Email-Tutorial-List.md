@@ -1,10 +1,21 @@
-Akash Chabhadia
+Angus Boxall
 
 * [ ] GPG keypair
 * [ ] Send signed email
 * [ ] GPG key uploaded
 * [ ] Obtain public key
 * [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
+
+Akash Chabhadia
+
+* [x] GPG keypair
+* [x] Send signed email
+* [x] GPG key uploaded
+* [x] Obtain public key
+* [x] Send encrypted email
 * [ ] Generate SMIME certificate 
 * [ ] Send SMIME signed email
 * [ ] Send SMIME encrypted email
@@ -196,9 +207,9 @@ Evan Hollins
 * [x] GPG key uploaded
 * [x] Obtain public key
 * [x] Send encrypted email
-* [ ] Generate SMIME certificate 
-* [ ] Send SMIME signed email
-* [ ] Send SMIME encrypted email
+* [x] Generate SMIME certificate 
+* [x] Send SMIME signed email
+* [x] Send SMIME encrypted email
 
 Finneas Buick
 
@@ -246,11 +257,11 @@ Jacobus van Staden
 
 James Goddard
 
-* [ ] GPG keypair
-* [ ] Send signed email
-* [ ] GPG key uploaded
-* [ ] Obtain public key
-* [ ] Send encrypted email
+* [x] GPG keypair
+* [x] Send signed email
+* [x] GPG key uploaded
+* [x] Obtain public key
+* [x] Send encrypted email
 * [ ] Generate SMIME certificate 
 * [ ] Send SMIME signed email
 * [ ] Send SMIME encrypted email
@@ -295,9 +306,9 @@ Komron Magharehabed
 * [x] GPG key uploaded
 * [x] Obtain public key
 * [x] Send encrypted email
-* [ ] Generate SMIME certificate 
-* [ ] Send SMIME signed email
-* [ ] Send SMIME encrypted email
+* [x] Generate SMIME certificate 
+* [x] Send SMIME signed email
+* [x] Send SMIME encrypted email
 
 Lauren Eldershaw
 
