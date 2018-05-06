@@ -1,0 +1,1 @@
+There is not much to do (again) this week. You can finish up the PGP/SMIME email task if you have not done so. Note also that there can be some UNIX based questions in the exam (see 2016 exam, Q10, 2017 exam Q8).
