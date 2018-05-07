@@ -158,11 +158,11 @@ Cong Trinh
 
 Donal Leonard
 
-* [ ] GPG keypair
-* [ ] Send signed email
-* [ ] GPG key uploaded
-* [ ] Obtain public key
-* [ ] Send encrypted email
+* [x] GPG keypair
+* [x] Send signed email
+* [x] GPG key uploaded
+* [x] Obtain public key
+* [x] Send encrypted email
 * [ ] Generate SMIME certificate 
 * [ ] Send SMIME signed email
 * [ ] Send SMIME encrypted email
