@@ -288,6 +288,17 @@ Jorge Mitac-Jara
 * [ ] Send SMIME signed email
 * [ ] Send SMIME encrypted email
 
+Jyothi Pradeep
+
+* [x] GPG keypair
+* [x] Send signed email
+* [x] GPG key uploaded
+* [x] Obtain public key
+* [x] Send encrypted email
+* [x] Generate SMIME certificate 
+* [x] Send SMIME signed email
+* [x] Send SMIME encrypted email
+
 Katie Wang
 
 * [x] GPG keypair
