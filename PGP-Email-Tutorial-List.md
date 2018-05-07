@@ -244,6 +244,17 @@ Jack Jensen
 * [ ] Send SMIME signed email
 * [ ] Send SMIME encrypted email
 
+Jack Masone
+
+* [x] GPG keypair
+* [x] Send signed email
+* [ ] GPG key uploaded
+* [ ] Obtain public key
+* [ ] Send encrypted email
+* [ ] Generate SMIME certificate 
+* [ ] Send SMIME signed email
+* [ ] Send SMIME encrypted email
+
 Jacobus van Staden
 
 * [ ] GPG keypair
