@@ -191,14 +191,14 @@ Einar Snorrason
 
 Elie Ajaka
 
-* [ ] GPG keypair
-* [ ] Send signed email
-* [ ] GPG key uploaded
-* [ ] Obtain public key
-* [ ] Send encrypted email
-* [ ] Generate SMIME certificate 
-* [ ] Send SMIME signed email
-* [ ] Send SMIME encrypted email
+* [x] GPG keypair
+* [x] Send signed email
+* [x] GPG key uploaded
+* [x] Obtain public key
+* [x] Send encrypted email
+* [x] Generate SMIME certificate 
+* [x] Send SMIME signed email
+* [x] Send SMIME encrypted email
 
 Evan Hollins
 
