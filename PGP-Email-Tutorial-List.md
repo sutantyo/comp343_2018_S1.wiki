@@ -152,9 +152,9 @@ Cong Trinh
 * [x] GPG key uploaded
 * [x] Obtain public key
 * [x] Send encrypted email
-* [ ] Generate SMIME certificate 
-* [ ] Send SMIME signed email
-* [ ] Send SMIME encrypted email
+* [x] Generate SMIME certificate 
+* [x] Send SMIME signed email
+* [x] Send SMIME encrypted email
 
 Donal Leonard
 
